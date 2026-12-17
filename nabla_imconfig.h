@@ -2,7 +2,9 @@
 #define _NABLA_IMCONFIG_H_
 
 // we use test engine's config as start template
+#ifndef NBL_IMGUI_MINIMAL
 #include "imgui_test_suite_imconfig.h"
+#endif
 #include <cstdint>
 
 //! Custom "ImTextureID" info struct for Nabla UI backend purposes for resource sampler & texture descriptor binding's array indicies
@@ -61,7 +63,9 @@ struct SImResourceInfo
 
 // options
 #define ImTextureID SImResourceInfo
+#ifndef NBL_IMGUI_MINIMAL
 #define IMGUI_ENABLE_FREETYPE
+#endif
 #define IMGUI_DISABLE_OBSOLETE_KEYIO
 #undef IMGUI_DISABLE_OBSOLETE_FUNCTIONS // it breaks things
 
